@@ -13,21 +13,21 @@ Studious Life is a web application aimed to make working students life easier. T
 ## Roles & Permissions
 
 ### Basic End Users
-> CRUD access to their own personal budget, savings, tasks, classes, caledar events, and schedule. \
-> Reading access to the public library. \
-> Creation, reading, and deleting access to self-published eBooks to the eLibrary.
+* CRUD access to their own personal budget, savings, tasks, classes, caledar events, and schedule. \
+* Reading access to the public library. \
+* Creation, reading, and deleting access to self-published eBooks to the eLibrary.
 
 ### Administrators (4 Classification)
 
 #### Basic Admin
-> Reading access to user's usernames, pfps, email, & role. \
-> Reading access to user suggestion or reports. \
-> Create replies from user reports.
+* Reading access to user's usernames, pfps, email, & role. \
+* Reading access to user suggestion or reports. \
+* Create replies from user reports.
 
 #### Special Admin
-> Creation of users. \
-> Updating user information with detailed reasons. \
-> Reading access to user authenticated applications but not accounts.
+* Creation of users. \
+* Updating user information with detailed reasons. \
+* Reading access to user authenticated applications but not accounts.
 
 #### Rule-Based Admin
 * Creation access to warning creation from user actions that violate terms & conditions, system policy, rules & regulations, or even the national or international law. \
@@ -35,9 +35,9 @@ Studious Life is a web application aimed to make working students life easier. T
 * User deletion with detailed reason. 
 
 #### Super Admin
-> Reading access to user's budget breakdown. \
-> Reading access to user logs. \
-> Reading access to user recovery options. 
+* Reading access to user's budget breakdown. \
+* Reading access to user logs. \
+* Reading access to user recovery options. 
 
 ## Functional Requirements 
 
