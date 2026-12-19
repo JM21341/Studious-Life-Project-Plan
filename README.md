@@ -30,9 +30,9 @@ Studious Life is a web application aimed to make working students life easier. T
 > Reading access to user authenticated applications but not accounts.
 
 #### Rule-Based Admin
-> Creation access to warning creation from user actions that violate terms & conditions, system policy, rules & regulations, or even the national or international law. \
-> User banning. \
-> User deletion with detailed reason. 
+* Creation access to warning creation from user actions that violate terms & conditions, system policy, rules & regulations, or even the national or international law. \
+* User banning. \
+* User deletion with detailed reason. 
 
 #### Super Admin
 > Reading access to user's budget breakdown. \
