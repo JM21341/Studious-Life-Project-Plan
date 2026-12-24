@@ -19,6 +19,10 @@ The system does not include  the following:
 
 ## Constraints
 
-### Contraints Table
-| Col1 | Col2 | Col3 |
-| --- | --- | --- |
+| ID | Category | Contraint | Difficulty | Soft/Hard | Reason/Source | Impact on the project |
+| :---: | --- | --- | :---: | :---: | --- | :--- |
+|  C-01 | People | This project is being built and maintained by a single developer | Hard | Hard | Solo major project |  <ul><li>The  system  may take a lot of time before it gets developed</li><li>The project may not be as polished as one with a complete team</li></ul> |
+|  C-02 | Time | The alpha release is estimated to be within the span of six months | Medium | Soft | Better competition while setting a realistic goal. The alpha release may change depending on the developer's free time. | Public release may provide recommendations, issues, or pull requests to the project |
+|  C-03 | Time | For school days, time given for this project must be 2-4 hours. For non-school days, time given must be 8 hours. | Medium | Hard | The developer is a student which limits the time for the project. | Based on the user's time in development, the project may be release earlier or later than the specified span range of six months (from C-02) | 
+| C-04 | Skills | The developer has knowledge in HTML, CSS, JS Basics, NodeJS and npm basic, and basic relational databases | Medium | Hard | The developer is still not a full-time full-stack  engineer but an aspiring one. | The project may only be implemented in a way that the user knows, like databases being mostly relational, etc. |
+| C-04 | Skills | The developer is willing to learn more about NodeJS, ExpressJS, React, and MongoDB | Hard | Soft | NodeJS is essential for hosting. ExpressJs and MongoDB helps in handling with metadatas in tasks, calendars, and eLibraries. There may be other frameworks or concepts that the developer can learn while creating the system. | The project may become more complete and functional. |
