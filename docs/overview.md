@@ -6,7 +6,7 @@ Studious Life is a web application aimed to make working students life easier.  
 
 ## Objectives
 
-By implementing budget tracking, tasks handling, calendar management, class and schedule management, and an eLibrary, it aims to make studying in a university more manageable.
+By implementing class and schedule management, tasks handling, calendar management, budget tracking, and an eLibrary, it aims to make studying in a university more manageable.
 
 ## Scope
 
